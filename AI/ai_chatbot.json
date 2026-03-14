@@ -1,0 +1,19 @@
+{
+  "name": "whatsapp-group-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp Bot with Group Features",
+  "main": "group-whatsapp-bot.js",
+  "scripts": {
+    "start": "node group-whatsapp-bot.js",
+    "dev": "nodemon group-whatsapp-bot.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "axios": "^1.6.0",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
